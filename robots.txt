@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://infiniteqvq.github.io/sitemap.xml
