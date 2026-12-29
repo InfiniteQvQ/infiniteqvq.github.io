@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://infiniteqvq.github.io/sitemap.xml
+
+Sitemap: https://lumevialab.xyz/sitemap.xml
